@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:54:45+00:00",
+  "generated_at": "2026-12-24T15:17:35+00:00",
   "total": 14,
   "up": 12,
   "down": 2,
@@ -7,17 +7,12 @@
     {
       "name": "Early Bird Strategies",
       "url": "https://earlybirdlife.com",
-      "checked_at": "2026-12-24T07:54:45+00:00",
-      "response_ms": 199,
+      "checked_at": "2026-12-24T15:17:35+00:00",
+      "response_ms": 787,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": false,
-          "ms": 157
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": false,
@@ -1452,25 +1447,25 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 199
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 787
         }
       ],
-      "uptime_24h": 74.31,
+      "uptime_24h": 74.65,
       "down_since": null
     },
     {
       "name": "LZR Marketing",
       "url": "https://lzrmarketing.com",
-      "checked_at": "2026-12-24T07:54:45+00:00",
-      "response_ms": 761,
+      "checked_at": "2026-12-24T15:17:36+00:00",
+      "response_ms": 792,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 284
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -2905,6 +2900,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 761
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 792
         }
       ],
       "uptime_24h": 100.0,
@@ -2913,17 +2913,12 @@
     {
       "name": "DCA-CardLinx",
       "url": "https://digcomall.org",
-      "checked_at": "2026-12-24T07:54:46+00:00",
-      "response_ms": 838,
+      "checked_at": "2026-12-24T15:17:37+00:00",
+      "response_ms": 825,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 948
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -4358,6 +4353,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 838
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 825
         }
       ],
       "uptime_24h": 83.33,
@@ -4366,17 +4366,12 @@
     {
       "name": "FMHero",
       "url": "https://fmhero.com",
-      "checked_at": "2026-12-24T07:54:46+00:00",
-      "response_ms": 358,
+      "checked_at": "2026-12-24T15:17:38+00:00",
+      "response_ms": 410,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 531
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -5811,6 +5806,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 358
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 410
         }
       ],
       "uptime_24h": 99.65,
@@ -5819,17 +5819,12 @@
     {
       "name": "Fuse Flex Space",
       "url": "https://fuseflexspace.com",
-      "checked_at": "2026-12-24T07:54:47+00:00",
-      "response_ms": 294,
+      "checked_at": "2026-12-24T15:17:38+00:00",
+      "response_ms": 321,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 515
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -7264,6 +7259,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 294
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 321
         }
       ],
       "uptime_24h": 100.0,
@@ -7272,17 +7272,12 @@
     {
       "name": "Helser Brothers",
       "url": "https://helserbrothers.com",
-      "checked_at": "2026-12-24T07:54:47+00:00",
-      "response_ms": 213,
+      "checked_at": "2026-12-24T15:17:38+00:00",
+      "response_ms": 309,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 308
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -8717,6 +8712,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 213
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 309
         }
       ],
       "uptime_24h": 100.0,
@@ -8725,17 +8725,12 @@
     {
       "name": "Desert Landscape Solutions",
       "url": "https://desertlandscapesolutions.com",
-      "checked_at": "2026-12-24T07:54:47+00:00",
-      "response_ms": 410,
+      "checked_at": "2026-12-24T15:17:39+00:00",
+      "response_ms": 464,
       "status_code": 200,
       "up": false,
       "reason": "Page loaded but missing expected text: 'Landscaping'",
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": false,
-          "ms": 4543
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -10170,6 +10165,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": false,
           "ms": 410
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": false,
+          "ms": 464
         }
       ],
       "uptime_24h": 71.53,
@@ -10178,17 +10178,12 @@
     {
       "name": "Who's Your Tech",
       "url": "https://whosyourtech.com",
-      "checked_at": "2026-12-24T07:54:48+00:00",
-      "response_ms": 96,
+      "checked_at": "2026-12-24T15:17:39+00:00",
+      "response_ms": 113,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 238
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -11623,6 +11618,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 96
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 113
         }
       ],
       "uptime_24h": 100.0,
@@ -11631,17 +11631,12 @@
     {
       "name": "Yellowstone Plumbing",
       "url": "https://yellowstoneplumbing.com",
-      "checked_at": "2026-12-24T07:54:48+00:00",
-      "response_ms": 90,
+      "checked_at": "2026-12-24T15:17:39+00:00",
+      "response_ms": 183,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 164
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -13076,6 +13071,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 90
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 183
         }
       ],
       "uptime_24h": 100.0,
@@ -13084,17 +13084,12 @@
     {
       "name": "Prescott Hotel",
       "url": "https://prescotthotelapartments.com",
-      "checked_at": "2026-12-24T07:54:48+00:00",
-      "response_ms": 1967,
+      "checked_at": "2026-12-24T15:17:40+00:00",
+      "response_ms": 1434,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 1864
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -14529,6 +14524,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 1967
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 1434
         }
       ],
       "uptime_24h": 95.83,
@@ -14537,17 +14537,12 @@
     {
       "name": "MBI Automation",
       "url": "https://mbiautomation.com",
-      "checked_at": "2026-12-24T07:54:50+00:00",
-      "response_ms": 1510,
+      "checked_at": "2026-12-24T15:17:41+00:00",
+      "response_ms": 1382,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 2206
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -15982,6 +15977,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 1510
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 1382
         }
       ],
       "uptime_24h": 99.31,
@@ -15990,17 +15990,12 @@
     {
       "name": "Desert Data Consulting",
       "url": "https://desertdataconsulting.com",
-      "checked_at": "2026-12-24T07:54:51+00:00",
-      "response_ms": 100,
+      "checked_at": "2026-12-24T15:17:42+00:00",
+      "response_ms": 152,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 254
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -17435,6 +17430,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 100
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 152
         }
       ],
       "uptime_24h": 98.61,
@@ -17443,17 +17443,12 @@
     {
       "name": "Stock Pot Malden",
       "url": "https://stockpotmalden.com",
-      "checked_at": "2026-12-24T07:54:51+00:00",
-      "response_ms": 758,
+      "checked_at": "2026-12-24T15:17:42+00:00",
+      "response_ms": 1012,
       "status_code": 200,
       "up": true,
       "reason": null,
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": true,
-          "ms": 1246
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": true,
@@ -18888,6 +18883,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": true,
           "ms": 758
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": true,
+          "ms": 1012
         }
       ],
       "uptime_24h": 100.0,
@@ -18896,17 +18896,12 @@
     {
       "name": "Interior Designer Demo",
       "url": "https://interiordesigner.poweredbylzr.com",
-      "checked_at": "2026-12-24T07:54:52+00:00",
+      "checked_at": "2026-12-24T15:17:44+00:00",
       "up": false,
       "status_code": null,
-      "response_ms": 91,
+      "response_ms": 205,
       "reason": "SSL problem: HTTPSConnectionPool(host='interiordesigner.poweredbylzr.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_",
       "history": [
-        {
-          "t": "2026-10-12T15:45:32+00:00",
-          "up": false,
-          "ms": 225
-        },
         {
           "t": "2026-10-12T22:36:51+00:00",
           "up": false,
@@ -20341,6 +20336,11 @@
           "t": "2026-12-24T07:54:45+00:00",
           "up": false,
           "ms": 91
+        },
+        {
+          "t": "2026-12-24T15:17:35+00:00",
+          "up": false,
+          "ms": 205
         }
       ],
       "uptime_24h": 0.0,
